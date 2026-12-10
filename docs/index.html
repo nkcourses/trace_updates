@@ -269,6 +269,7 @@
 
   <h4>The panel</h4>
   <a href="#two-views">One clip at a time</a>
+  <a href="#project-scan">A free look at the project</a>
   <a href="#repeats">Repeats and sections</a>
   <a href="#find">Finding every use</a>
   <a href="#views">Three ways to see the uses</a>
@@ -353,7 +354,7 @@
   <table>
     <tr><th>It is not</th><th>What you actually want</th></tr>
     <tr><td class="no">A media manager</td><td>Trace never moves, renames, copies, consolidates or deletes a single file. It reads.</td></tr>
-    <tr><td class="no">An unused-media finder</td><td>Trace scans the clip <em>you selected</em>. "What media in this project is not used?" is a different question — that is <a href="#trace-plus">Trace+</a>.</td></tr>
+    <tr><td class="no">An unused-media finder</td><td>Trace scans the clip <em>you selected</em>. Once per project it will <a href="#project-scan">count</a> the clips that are on no timeline, but it never lists them. The list itself is <a href="#trace-plus">Trace+</a>.</td></tr>
     <tr><td class="no">A duplicate finder</td><td>It shows repeats of one clip, not every duplicated asset in the project. Also Trace+.</td></tr>
     <tr><td class="no">A project archiver or trimmer</td><td>It will not shrink your project folder or collect only the used media. Trace+.</td></tr>
     <tr><td class="no">A reporting or export tool</td><td>No CSV, no PDF, no cue sheet. <strong>Copy list</strong> puts plain text on the clipboard, and that is the whole of it.</td></tr>
@@ -414,6 +415,35 @@
       Premiere selection at once.</li>
   </ol>
   <p>With nothing selected, Trace waits. That is the whole loop; everything below is detail.</p>
+
+
+  <!-- Trace 1.6.0. Copy rules: "plugin", never "panel"; no em dashes.
+       Wording matches the card in js/main.js (paintScanCard). -->
+  <h2 id="project-scan">A free look at the project</h2>
+  <p><strong>Once per project, Trace counts the clips that are on no timeline.</strong> You do not
+  have to do anything. A little while after you open Trace, when nothing is selected and the plugin
+  is idle, it checks the open project and shows a card under <strong>Select a clip</strong>:</p>
+  <div class="note">
+    <p style="margin:0"><b>214 clips are on no timeline</b><br>
+    That's 3h 12m of footage nobody has used.<br>
+    196 sequences · 12,541 clips · 214 never used</p>
+  </div>
+  <p>The numbers are your project's own. A clip counts as used if any timeline uses it, or uses a
+  subclip of it, or another import of the same file. Titles, colour mattes and other items with no
+  media file are left out, and so are stills when the running time is added up.</p>
+  <ul>
+    <li><strong>It does not slow Trace down.</strong> Nothing happens while Trace opens, and it waits
+    whenever you are working with a clip. The count reuses the scan Trace needs anyway, so the first
+    clip you click afterwards comes up straight away.</li>
+    <li><strong>Once per project.</strong> After you have seen the card it does not come back for that
+    project. <strong>Not now</strong> closes it.</li>
+    <li><strong>A count, not a list.</strong> Trace does not say which clips they are, how much disk
+    space they take, or move anything. That is what
+    <a href="#trace-plus">Trace+</a> is for: it lists every one, weighs them in GBs and files them into
+    an <code>_UNUSED</code> bin. <strong>See them in Trace+</strong> opens its page.</li>
+    <li><strong>No card?</strong> Either nothing in the project is unused, or Trace has already shown
+    it for this project.</li>
+  </ul>
 
   <h2 id="repeats">Repeats and sections</h2>
   <p><strong>&ldquo;Nine uses&rdquo; and &ldquo;nine different bits of footage&rdquo; are not the

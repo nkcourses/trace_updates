@@ -1,9 +1,11 @@
 {
-  "latest": "1.5.2",
-  "released": "2026-11-23",
-  "headline": "Unused footage thumbnails fill their frame",
-  "url": "https://nkcourses.github.io/trace_updates/#views",
+  "latest": "1.6.0",
+  "released": "2026-12-10",
+  "headline": "Once per project, Trace counts the clips that are on no timeline",
+  "url": "https://nkcourses.github.io/trace_updates/#project-scan",
   "notes": [
-    "**A thumbnail of unused footage no longer sits small in a black frame** when the clip is smaller than the first one Trace made previews from."
+    "**A free look at the whole project, once.** A little while after you open Trace, with no clip selected, it counts the clips that are on no timeline and how long that footage runs, and shows it under Select a clip.",
+    "**It does not slow Trace down.** Nothing runs while Trace opens, and it reuses the scan Trace needs anyway, so the first clip you click afterwards comes up straight away.",
+    "**Once per project.** After you have seen the card it does not come back for that project. Not now closes it."
   ]
 }
