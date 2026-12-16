@@ -1,11 +1,12 @@
 {
-  "latest": "1.6.0",
-  "released": "2026-12-10",
-  "headline": "Once per project, Trace counts the clips that are on no timeline",
-  "url": "https://nkcourses.github.io/trace_updates/#project-scan",
+  "latest": "1.7.0",
+  "released": "2026-12-16",
+  "headline": "See which part of a shot each use is, and thumbnails always arrive",
+  "url": "https://nkcourses.github.io/trace_updates/#repeats",
   "notes": [
-    "**A free look at the whole project, once.** A little while after you open Trace, with no clip selected, it counts the clips that are on no timeline and how long that footage runs, and shows it under Select a clip.",
-    "**It does not slow Trace down.** Nothing runs while Trace opens, and it reuses the scan Trace needs anyway, so the first clip you click afterwards comes up straight away.",
-    "**Once per project.** After you have seen the card it does not come back for that project. Not now closes it."
+    "**Every use now says which part of the shot it is: PART 1, PART 2, PART 3.** The same number is the same part in every sequence, in the colour of its bar.",
+    "**\"3 sections\" is now \"3 different parts\"**, and the OTHER tab and tag are now Used once. Two trims of one shot a few frames apart count as one part and share a colour.",
+    "**Thumbnails no longer stay blank until you scroll.** Trace keeps asking until every one on screen is drawn, and tries again when Premiere is busy.",
+    "**Replace or slip a shot and its thumbnail changes with it**, instead of keeping the old picture."
   ]
 }
