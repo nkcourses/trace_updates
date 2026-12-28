@@ -1,12 +1,11 @@
 {
-  "latest": "1.7.0",
-  "released": "2026-12-16",
-  "headline": "See which part of a shot each use is, and thumbnails always arrive",
-  "url": "https://nkcourses.github.io/trace_updates/#repeats",
+  "latest": "1.8.0",
+  "released": "2026-12-28",
+  "headline": "Open any use in the Source Monitor with one click",
+  "url": "https://nkcourses.github.io/trace_updates/#source",
   "notes": [
-    "**Every use now says which part of the shot it is: PART 1, PART 2, PART 3.** The same number is the same part in every sequence, in the colour of its bar.",
-    "**\"3 sections\" is now \"3 different parts\"**, and the OTHER tab and tag are now Used once. Two trims of one shot a few frames apart count as one part and share a colour.",
-    "**Thumbnails no longer stay blank until you scroll.** Trace keeps asking until every one on screen is drawn, and tries again when Premiere is busy.",
-    "**Replace or slip a shot and its thumbnail changes with it**, instead of keeping the old picture."
+    "**Point at a use and a small monitor icon appears on it.** Click it to open that use in the Source Monitor with its in and out points set.",
+    "**It is in all three views**: List, List with thumbnails and Icon view.",
+    "**Your playhead stays where it is.** Shift-click and double-click still do the same thing."
   ]
 }
