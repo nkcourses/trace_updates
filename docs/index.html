@@ -518,6 +518,9 @@
       whichever one you are in.</figcaption>
   </figure>
   <ul>
+    <li><strong>The Source Monitor icon</strong> appears on the use you point at: after the tag in List
+      view, beside the timecode in List with thumbnails, and in the corner of the picture in Icon view.
+      See <a href="#source">The Source Monitor</a>.</li>
     <li><strong>The slider in the bottom bar</strong> makes the frames bigger or smaller, or the text in
       List view, and each view remembers its own size.</li>
     <li><strong>A frame is what the sequence shows at that moment</strong>, not the clip on its own,
@@ -606,15 +609,15 @@
     <tr><td>Click a use, with a selection running</td><td><strong>Adds or removes it</strong> — so
       &ldquo;select all, drop the two I don&rsquo;t want&rdquo; needs no modifier. The playhead still
       goes there</td></tr>
-    <tr><td><kbd>Shift</kbd>-click, or double-click</td><td>Open in the Source Monitor, with that use set as in/out</td></tr>
+    <tr><td>The monitor icon on a use, <kbd>Shift</kbd>-click, or double-click</td><td>Open in the Source Monitor, with that use set as in/out. The icon appears on the use you point at</td></tr>
     <tr><td><kbd>Cmd</kbd> / <kbd>Ctrl</kbd>-click, or the tick box</td><td>Add or remove from the selection</td></tr>
     <tr><td><kbd>Alt</kbd>-click</td><td><strong>Find in Project</strong> — copies the clip's name for the
       Project panel's Find box (<kbd>Cmd</kbd>/<kbd>Ctrl</kbd>-F). The <strong>Find</strong> button beside the
       bin path does the same thing</td></tr>
     <tr><td>The arrows</td><td>Step through every use on screen</td></tr>
   </table>
-  <p><kbd>Shift</kbd> and double-click do the same thing deliberately, so the Source Monitor is
-  reachable whichever one you reach for.</p>
+  <p>The icon, <kbd>Shift</kbd>-click and double-click all do the same thing deliberately, so the
+  Source Monitor is reachable whichever one you reach for.</p>
 
   <h2 id="nests">Nested sequences</h2>
   <p>If a clip lives inside a nest and that nest is cut into a master, Trace reports
@@ -745,13 +748,21 @@
   </div>
 
   <h2 id="source">The Source Monitor</h2>
-  <p><kbd>Shift</kbd>-click or double-click any use to open that clip in the Source Monitor with
-  <strong>the used section marked as in and out points</strong>, so you are looking at exactly the
-  stretch Trace is describing.</p>
+  <p>Point at any use and a small monitor icon appears on it. Click it to open that clip in the
+  Source Monitor with <strong>the used section marked as in and out points</strong>, so you are
+  looking at exactly the stretch Trace is describing. Your playhead stays where it is.
+  <kbd>Shift</kbd>-click or double-click a use does the same thing.</p>
 
   <figure>
-    <img src="assets/feature-source-monitor.gif" alt="Shift-clicking a use in Trace and the clip opening in the Source Monitor with in and out points set around that section.">
+    <img src="assets/feature-source-monitor.gif" alt="Pointing at a use in Trace, clicking the monitor icon that appears on it, and the clip opening in the Source Monitor with in and out points set around that section.">
     <figcaption><strong>Open in the Source Monitor</strong> — with the used range already marked.</figcaption>
+  </figure>
+
+  <figure class="trio">
+    <img src="assets/ui-source-list.png" alt="Trace in List view, pointing at a use: the monitor icon is after the tag.">
+    <img src="assets/ui-source-thumbs.png" alt="Trace in List with thumbnails, pointing at a use: the monitor icon is beside the timecode.">
+    <img src="assets/ui-source-icons.png" alt="Trace in Icon view, pointing at a use: the monitor icon is in the corner of the picture.">
+    <figcaption>Where the icon is in List view, List with thumbnails and Icon view.</figcaption>
   </figure>
 
   <div class="note warn">
